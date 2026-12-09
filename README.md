@@ -1,8 +1,9 @@
 # wobkot
 
-09/12/26
----------
-removed jailbroken notify from kernel.js
+
+
+09/12/26 - removed jailbroken notify from kernel.js
+-----------------------------------------
 
 Updated userland to use newer JSC bugs.
 
