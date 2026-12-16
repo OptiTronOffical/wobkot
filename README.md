@@ -1,5 +1,8 @@
 # wobkot
 
+16/12/16 - updated payload to GoldHEN v2.4b19
+------------------------------------------------
+
 
 
 09/12/26 - removed jailbroken notify from kernel.js
